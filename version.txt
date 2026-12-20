@@ -23,7 +23,7 @@ VSVersionInfo(
                         StringStruct(u'FileDescription', u'Resource Updater'),  # 文件描述
                         StringStruct(u'FileVersion', u'1.0.0.0'),  # 文件版本
                         StringStruct(u'InternalName', u'v1 Beta'),  # 内部名称
-                        StringStruct(u'LegalCopyright', u'GPL-3.0 NC'),  # 版权
+                        StringStruct(u'LegalCopyright', u'GPL-3.0 under Responsible Source'),  # 版权
                         StringStruct(u'OriginalFilename', u'Updater.exe'),  # 原始文件名
                         StringStruct(u'ProductName', u'Updater'),  # 产品名称
                         StringStruct(u'ProductVersion', u'1.0.1.0')  # 产品版本
