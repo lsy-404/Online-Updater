@@ -379,7 +379,7 @@ progress_bar = ttk.Progressbar(root, variable=progress_var, maximum=100)  # 使�
 progress_bar.place(x=10, y=350, width=380, height=20)
 
 # 添加开源软件信息
-license_label = tk.Label(root, text=f"Open-Source On\nGNU GENERAL PUBLIC LICENSE\nAuthor: Wuyilingwei\nProgram Version: v{PROGRAM_VERSION}", wraplength=380, justify="left", font=("Helvetica", 10, "bold"))
+license_label = tk.Label(root, text=f"Licensed under\nGPLNC-1.0\nAuthor: Wuyilingwei\nProgram Version: v{PROGRAM_VERSION}", wraplength=380, justify="left", font=("Helvetica", 10, "bold"))
 license_label.place(x=10, y=370)
 
 # 添加Github链接
